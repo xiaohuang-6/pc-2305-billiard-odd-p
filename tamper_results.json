@@ -1,0 +1,188 @@
+{
+  "all_rejected": true,
+  "problem": "PC-2305",
+  "tamper_passed": 36,
+  "tamper_total": 36,
+  "tests": [
+    {
+      "detail": "rc=2",
+      "name": "T01_verify_refuses_dash_O",
+      "rejected": true
+    },
+    {
+      "detail": "rc=2",
+      "name": "T02_verify_refuses_PYTHONOPTIMIZE_1",
+      "rejected": true
+    },
+    {
+      "detail": "rc=2",
+      "name": "T03_tamper_refuses_dash_O",
+      "rejected": true
+    },
+    {
+      "detail": "rc=2",
+      "name": "T04_tamper_refuses_PYTHONOPTIMIZE_1",
+      "rejected": true
+    },
+    {
+      "detail": "B3[0,1]=3",
+      "name": "T05_Bd_entry_01_corrupted",
+      "rejected": true
+    },
+    {
+      "detail": "B4[3,2]+1",
+      "name": "T06_Bd_entry_32_corrupted",
+      "rejected": true
+    },
+    {
+      "detail": "c2+1",
+      "name": "T07_Phi3_quad_coeff_corrupted",
+      "rejected": true
+    },
+    {
+      "detail": "c1-1",
+      "name": "T08_Phi5_lin_coeff_corrupted",
+      "rejected": true
+    },
+    {
+      "detail": "c0+1",
+      "name": "T09_Phi6_const_coeff_corrupted",
+      "rejected": true
+    },
+    {
+      "detail": "z-4 != z-3",
+      "name": "T10_wrong_linear_factor_z_minus_d",
+      "rejected": true
+    },
+    {
+      "detail": "Mb[1,2]+1",
+      "name": "T11_Mb_full_entry_corrupted",
+      "rejected": true
+    },
+    {
+      "detail": "Ms[0,2]=0",
+      "name": "T12_Ms_breaks_JP_self_adjoint",
+      "rejected": true
+    },
+    {
+      "detail": "Mr[1,0]-1",
+      "name": "T13_Mr_breaks_involution",
+      "rejected": true
+    },
+    {
+      "detail": "Psi[2,3]=0 breaks upper-right zero block",
+      "name": "T14_Psi_breaks_block_conjugacy",
+      "rejected": true
+    },
+    {
+      "detail": "I2(5)+1",
+      "name": "T15_d2_closed_form_corrupted",
+      "rejected": true
+    },
+    {
+      "detail": "Jordan block size 3",
+      "name": "T16_d2_not_diagonalizable",
+      "rejected": true
+    },
+    {
+      "detail": "3 factors",
+      "name": "T17_reducible_cubic_rejected",
+      "rejected": true
+    },
+    {
+      "detail": "fake [-20,12,-12,1]",
+      "name": "T18_non_pisot_cubic_rejected",
+      "rejected": true
+    },
+    {
+      "detail": "disc3=-1296",
+      "name": "T19_d3_not_all_real_rejected",
+      "rejected": true
+    },
+    {
+      "detail": "c1=3/2 != 1/2",
+      "name": "T20_wrong_asym_c1_rejected",
+      "rejected": true
+    },
+    {
+      "detail": "rho_10 < 2d^2-d-3",
+      "name": "T21_w2_bound_swapped_with_upper_rejected",
+      "rejected": true
+    },
+    {
+      "detail": "coeff_y_z=+1 creates singularity",
+      "name": "T22_F3_p3_sign_flip_breaks_G1",
+      "rejected": true
+    },
+    {
+      "detail": "coeff_x_z=coeff_y_z=0 singular at [0:0:1]",
+      "name": "T23_F6_p3_drop_Z_terms_breaks_G1",
+      "rejected": true
+    },
+    {
+      "detail": "all partials 0 mod 3",
+      "name": "T24_Fermat_p3_singular_detected",
+      "rejected": true
+    },
+    {
+      "detail": "1+s == 0 mod 3",
+      "name": "T25_slope_s_minus1_degenerate",
+      "rejected": true
+    },
+    {
+      "detail": "gcd_deg=3",
+      "name": "T26_inseparable_inf_poly_rejected",
+      "rejected": true
+    },
+    {
+      "detail": "missing t^{2d} y^2",
+      "name": "T27_d4_p3_unperturbed_eta0_rejected",
+      "rejected": true
+    },
+    {
+      "detail": "S=c_i cancels leading term",
+      "name": "T28_d7_p3_sum_ne_0_collision_detected",
+      "rejected": true
+    },
+    {
+      "detail": "j=1 lies on line",
+      "name": "T29_newton_polygon_interior_touch_rejected",
+      "rejected": true
+    },
+    {
+      "detail": "j=1 below line",
+      "name": "T30_newton_polygon_interior_below_rejected",
+      "rejected": true
+    },
+    {
+      "detail": "I3(5)+1",
+      "name": "T31_cpp_seq_mismatch_rejected",
+      "rejected": true
+    },
+    {
+      "detail": "rho_5=40",
+      "name": "T32_cpp_rho_mismatch_rejected",
+      "rejected": true
+    },
+    {
+      "detail": "gs_gcd_deg=1",
+      "name": "T33_cpp_ff_gcd_mismatch_rejected",
+      "rejected": true
+    },
+    {
+      "detail": "one check false",
+      "name": "T34_audit_single_false_fails_all",
+      "rejected": true
+    },
+    {
+      "detail": "sha256 mismatch",
+      "name": "T35_manifest_hash_mismatch_rejected",
+      "rejected": true
+    },
+    {
+      "detail": "math balance check",
+      "name": "T36_unbalanced_dollar_rejected",
+      "rejected": true
+    }
+  ]
+}

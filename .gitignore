@@ -1,0 +1,5 @@
+verify_cpp
+__pycache__/
+*.pyc
+*.pyo
+*.o

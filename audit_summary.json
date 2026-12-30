@@ -1,0 +1,24 @@
+{
+  "all_passed": true,
+  "checked_by_calculation": {
+    "t1_d2_closed_form_8n2_plus_2": true,
+    "t1_d2_jordan_block_3_and_1": true,
+    "t1_full_matrix_conjugacy_d2_10": true,
+    "t1_phi_irreducible_Q_d3_64": true,
+    "t1_quotient_charpoly_d2_64": true,
+    "t2_arb_bounds_d3_1000": true,
+    "t2_arb_disc_signs_d3_1000": true,
+    "t2_arb_gap_to_w2_positive": true,
+    "t2_arb_pisot_d3_1000": true,
+    "t2_asymptotics_convergence_d1000": true,
+    "t2_asymptotics_exact_c1_c5": true,
+    "t2_intersection_ratio_convergence": true,
+    "t3_odd_p_div_d_14_pairs_G1_G2_G3_Gauss": true,
+    "t4_witness_polynomials_and_resultants": true,
+    "t5_literature_and_9506_consistency": true,
+    "t6_cpp17_crosscheck": true
+  },
+  "passed_count": 16,
+  "problem": "PC-2305",
+  "total_checks": 16
+}
